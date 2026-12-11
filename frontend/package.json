@@ -29,7 +29,7 @@
     "@primeuix/themes": "^1.0.0",
     "@primevue/forms": "^4.3.1",
     "@primevue/themes": "^4.3.1",
-    "@tailwindcss/vite": "^4.0.9",
+    "@tailwindcss/vite": "^4.3.5",
     "chai": "^5.1.0",
     "esbuild": "^0.25.5",
     "primeicons": "^7.0.0",
@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@primevue/auto-import-resolver": "^4.3.1",
-    "@tailwindcss/postcss": "^4.1.8",
+    "@tailwindcss/postcss": "^4.3.5",
     "@vitejs/plugin-vue": "^5.2.4",
     "autoprefixer": "^10.4.21",
     "eslint": "^8.49.0",
